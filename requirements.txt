@@ -1,0 +1,6 @@
+requests
+FreeSimpleGUI
+openpyxl
+pywin32
+pymysql
+pillow
